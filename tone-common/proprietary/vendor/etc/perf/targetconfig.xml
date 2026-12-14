@@ -48,6 +48,7 @@
              TotalNumCores="4"
              SocIds="246,291"
              SynCore="1"
+             CpufreqGov="1"
              MinCoreOnline="0" />
 
          <ClustersInfo Id="0" NumCores="2" Type="little" />
@@ -64,6 +65,7 @@
              TotalNumCores="4"
              SocIds="305,312"
              SynCore="1"
+             CpufreqGov="1"
              MinCoreOnline="0" />
 
          <ClustersInfo Id="0" NumCores="2" Type="little" MaxFrequency="1593600" />

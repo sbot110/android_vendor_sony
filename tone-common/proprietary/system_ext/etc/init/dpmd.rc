@@ -10,6 +10,7 @@ on post-fs-data
 
 #start dpmd service
 service dpmd /system/system_ext/bin/dpmd
+    setenv LD_PRELOAD /system_ext/lib64/libdpmd_shim.so
     class late_start
     socket dpmd stream 660 root radio
     socket tcm  stream 660 root inet
